@@ -16,9 +16,9 @@ function About() {
               funcionales.
             </p>
             <p>
-              Me estoy concentrando en el desarrollo frontend, utilizando
-              tecnologías como HTML, CSS, JavaScript y React para construir
-              interfaces de usuario intuitivas y responsivas.
+              Me estoy concentrando en el desarrollo full-stack, utilizando
+              tecnologías como HTML, CSS, JavaScript React para construir
+              interfaces de usuario intuitivas y responsivas, junto con bases de datos MySQL, PostgreSQL, Firebase y Supabase.
             </p>
             <p>
               Mi objetivo es generar valor y desarrollarme profesionalemte en el campo de la programación, contribuyendo a proyectos innovadores y
@@ -33,7 +33,7 @@ function About() {
             </div>
             <div className="fact">
               <span className="fact__label">Enfoque</span>
-              <span className="fact__value">Desarrollo Frontend</span>
+              <span className="fact__value">Desarrollo Full-Stack</span>
             </div>
             <div className="fact">
               <span className="fact__label">Formación</span>
