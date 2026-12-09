@@ -1,5 +1,5 @@
 import proyecto1 from "../Assets/personal_finances_tracker_muestra.png";
-import proyecto2 from "../Assets/goal_handler_muestra.png";
+import proyecto2 from "../Assets/Task_Manager.png";
 import proyecto3 from "../Assets/Negocio_muestra.png";
 import proyecto4 from "../Assets/Sig_muestra.png";
 import proyecto5 from "../Assets/Arq_microservicios_muestra.png";
@@ -44,7 +44,7 @@ export const curatedProjects = [
     ),
   },
   {
-    repo: "Goal_Handler",
+    repo: "Task_Manager",
     image: proyecto2,
     tags: stackTags(
       "React",
@@ -58,12 +58,18 @@ export const curatedProjects = [
      title: "CORDOBA S.A.S.",
      image: proyecto3,
      description: "Landing page profesional para **Córdoba S.A.S.**, empresa especializada en acabados, reformas y pintura en el Valle de Aburrá y Oriente (Antioquia, Colombia). El sitio presenta los servicios, proyectos destacados, trayectoria, valores y facilita el contacto con potenciales clientes.",
-     tags: stackTags("React", "JavaScript", "Firebase"),
+     tags: stackTags(
+      "React", 
+      "JavaScript", 
+      "Firebase"),
    },
    {
      title: "GeoAburrá",
      image: proyecto4,
      description: "Aplicación web para cargar, visualizar, reproyectar y almacenar capas geoespaciales (GeoJSON, Shapefile, KML), con soporte para dos motores de renderizado intercambiables: Leaflet (estándar) y MapLibre GL (alto rendimiento, WebGL).",
-     tags: stackTags("React", "JavaScript", "Supabase"),
+     tags: stackTags(
+      "React", 
+      "JavaScript", 
+      "Supabase"),
    },
 ];
